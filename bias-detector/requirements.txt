@@ -1,0 +1,11 @@
+pandas
+numpy
+scipy
+hdbscan
+scikit-learn
+matplotlib
+seaborn
+fpdf2
+fastapi
+uvicorn
+python-multipart
